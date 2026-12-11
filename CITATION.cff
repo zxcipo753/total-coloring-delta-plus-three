@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "Please cite the preprint when using the results or the verification code."
+title: "Total coloring with three extra colors in large maximum degree"
+type: software
+version: "1.0.0"
+date-released: "2026-12-11"
+repository-code: "https://github.com/zxcipo753/total-coloring-delta-plus-three"
+authors:
+  - family-names: Peng
+    given-names: Qian
+    email: qianpeng@student.unimelb.edu.au
+    orcid: "https://orcid.org/0009-0009-2486-2485"
+  - family-names: Wu
+    given-names: Peiwei
+    orcid: "https://orcid.org/0009-0008-3096-1669"
+contact:
+  - family-names: Peng
+    given-names: Qian
+    email: qianpeng@student.unimelb.edu.au
+    orcid: "https://orcid.org/0009-0009-2486-2485"
+license:
+  - CC-BY-4.0
+  - MIT
+keywords:
+  - total coloring
+  - total chromatic number
+  - probabilistic method
+  - prescribed edge palettes
+  - Lovasz local lemma
+preferred-citation:
+  type: unpublished
+  title: "Total coloring with three extra colors in large maximum degree"
+  authors:
+    - family-names: Peng
+      given-names: Qian
+      email: qianpeng@student.unimelb.edu.au
+      orcid: "https://orcid.org/0009-0009-2486-2485"
+    - family-names: Wu
+      given-names: Peiwei
+      orcid: "https://orcid.org/0009-0008-3096-1669"
+  year: 2026
+  date-released: "2026-12-11"
+  status: preprint
+  version: "1.0.0"
+  url: "https://github.com/zxcipo753/total-coloring-delta-plus-three"
+  license: CC-BY-4.0

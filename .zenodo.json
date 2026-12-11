@@ -1,0 +1,46 @@
+{
+  "title": "Total coloring with three extra colors in large maximum degree",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-11",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Peng, Qian",
+      "orcid": "0009-0009-2486-2485",
+      "affiliations": []
+    },
+    {
+      "name": "Wu, Peiwei",
+      "orcid": "0009-0008-3096-1669",
+      "affiliations": []
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Peng, Qian",
+      "orcid": "0009-0009-2486-2485",
+      "type": "ContactPerson",
+      "affiliations": []
+    }
+  ],
+  "description": "Every finite simple graph of sufficiently large maximum degree d has a total coloring with at most d + 3 colors, with an absolute degree threshold independent of the order of the graph. The proof decomposes nonsparse neighborhoods into dense blocks, edge-colors the exterior with d + 1 colors, and assigns a carefully equalized subset of vertices their missing edge colors so that each pinned vertex can absorb two incoming conflicts while keeping the conflict graph at maximum degree two. A discrete Bernoulli clock preserves a linear supply of unused zero-load destinations through the ordinary stages, allowing simultaneous graph surgery to redirect one representative from every odd conflict cycle without creating new cycles or exceeding degree two before two fresh colors clean the exterior and prescribed edge palettes complete the dense blocks. The paper also establishes fixed-seed obstructions illustrating why two extra colors remain open in general.",
+  "keywords": [
+    "total coloring",
+    "total chromatic number",
+    "probabilistic method",
+    "prescribed edge palettes",
+    "Lovasz local lemma"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/zxcipo753/total-coloring-delta-plus-three/tree/v1.0.0",
+      "relation": "issupplementto",
+      "scheme": "url"
+    }
+  ],
+  "language": "eng",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "notes": "Correspondence may be addressed to Qian Peng at qianpeng@student.unimelb.edu.au."
+}
